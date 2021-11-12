@@ -1,9 +1,9 @@
-# Team Members:
+# Team Members
 Nick Clason
 Ben Swanson
 Jack Komrska
 
-# Advisor:
+# Advisor
 Nitin
 
 # Project Abstract (400 words)
