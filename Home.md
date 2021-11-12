@@ -1,6 +1,6 @@
-Welcome to the SCK Finance wiki!
+# Welcome to the SCK Finance wiki!
 
-Final Design Report
+## Final Design Report
 
 1. [Project Description](Project-Description)
 2. [User Stories and Design Diagrams](User-Stories-and-Design-Diagrams)
