@@ -2,12 +2,12 @@ Welcome to the SCK Finance wiki!
 
 Final Design Report
 
-1. Project Description
-2. User Stories and Design Diagrams
-3. Project Tasks, Timeline, and Effort Matrix
-4. ABET Concerns
-5. Slideshow
-6. Self-Assessment Essays
-7. Professional Biographies
-8. Budget
-9. Appendix
+1. [Project Description](Project-Description)
+2. [User Stories and Design Diagrams](User-Stories-and-Design-Diagrams)
+3. [Project Tasks, Timeline, and Effort Matrix](Task-List,-Timeline,-and-Effort-Matrix)
+4. [ABET Concerns](ABET-Concerns)
+5. [Slideshow](Slideshow)
+6. [Self-Assessment Essays](Self-Assesment-Essays)
+7. [Professional Biographies](Professional-Biographies)
+8. [Budget](Budget)
+9. [Appendix](Appendix)
