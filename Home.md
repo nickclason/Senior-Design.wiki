@@ -2,7 +2,7 @@ Welcome to the SCK Finance wiki!
 
 Final Design Report
 
-1. [Team Names and Project Abstract](Home)
+1. [Team Names and Project Abstract](Team Names and Project Abstract)
 2. Project Description
 3. User Stories
 4. Design Diagrams
