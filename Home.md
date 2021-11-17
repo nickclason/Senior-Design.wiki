@@ -10,8 +10,10 @@
 6. [Self-Assessment Essays](Self-Assesment-Essays)
 7. [Professional Biographies](Professional-Biographies)
 <ul>
+    <ul>
       <li>Indented item</li>
       <li>Indented item</li>
+    </ul>
 </ul>
 [Nick](https://github.com/nickclason/Senior-Design/blob/main/Assignments/1-Professional%20Biography/NickClason_ProfBio.md)
 [Ben](https://github.com/nickclason/Senior-Design/blob/main/Assignments/1-Professional%20Biography/BenSwanson_ProfBio.md)
