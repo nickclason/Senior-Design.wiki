@@ -10,6 +10,15 @@
 * As a **person** with multiple investments, I want to be able to **track all of my investments in an online portfolio**, so that I can easily **view and make more informed decisions about my investments**.
 
 # Design Diagrams
+
+* Ellipses are stakeholders
+* Rectangles are the stakeholders actions
+* Parallelograms are the outcomes
+* Parallelograms with wavy lines are data storage
+* Solid lines are used to connect stakeholders to their actions/outcomes Double Lines designate where data is stored
+
+Goal being modeled: Allow the investor to make informed investments using the analytics from the application
+
 ![DO](https://github.com/nickclason/Senior-Design/blob/main/Assignments/Design_Diagrams/d0.png)
 
 ![D1](https://github.com/nickclason/Senior-Design/blob/main/Assignments/Design_Diagrams/d1.png)
