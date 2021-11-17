@@ -1,5 +1,0 @@
-# Nick
-
-# Ben
-
-# Jack
