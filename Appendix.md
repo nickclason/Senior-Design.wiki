@@ -10,6 +10,7 @@
 # Resources/References
 * [AngularJS](https://angular.io/guide/ajs-quick-reference)
 * [Flask](https://flask.palletsprojects.com/en/2.0.x/quickstart/)
+
 * API's
-+ [House Stock Watcher](https://housestockwatcher.com/api)
-+ [Senate Stock Watcher](https://senatestockwatcher.com/api)
+ * [House Stock Watcher](https://housestockwatcher.com/api)
+ * [Senate Stock Watcher](https://senatestockwatcher.com/api)
