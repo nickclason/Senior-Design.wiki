@@ -23,7 +23,7 @@
 ### Jack
 * Research various algorithms that can be used to analyze data ✅
 * Investigate methods of tracking investments by government officials that can be used for future price forecasts ✅
-* * Design a database that can hold assorted financial data ✅
+* Design a database that can hold assorted financial data ✅
 
 # Resources/References
 * Frameworks
