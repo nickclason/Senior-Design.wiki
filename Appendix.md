@@ -15,3 +15,9 @@
 * API's
     * [House Stock Watcher](https://housestockwatcher.com/api)
     * [Senate Stock Watcher](https://senatestockwatcher.com/api)
+
+* Financial Resources
+    * [How to Analyze Stocks for Beginners](https://www.benzinga.com/money/how-to-analyze-stock/)
+    * [How to Analyze Stocks: Fundamental vs Technical Analysis](https://www.liberatedstocktrader.com/how-to-analyze-a-stock/#technicalanalysis)
+    * [Miscellaneous Financial Information](https://www.investopedia.com/)
+
