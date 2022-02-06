@@ -26,3 +26,5 @@
 1. [View Metrics](View-Metrics)
 2. [View Predictions](View-Predictions)
 
+
+[FAQ](FAQ)
