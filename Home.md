@@ -14,3 +14,5 @@
 7. [Budget](Budget)
 8. [Appendix](Appendix)
 9. [Code Repository](https://github.com/nickclason/Senior-Design)
+
+## User Guide
