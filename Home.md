@@ -16,3 +16,13 @@
 9. [Code Repository](https://github.com/nickclason/Senior-Design)
 
 ## User Guide
+### Getting Started
+1. [Creating an Account](Creating-An-Account)
+2. [Login to Account](Login-To-Account)
+3. [Add to Portfolio](Add-To-Portfolio)
+4. [Customize Dashboard](Customize-Dashboard)
+
+### How to use analytics
+1. [View Metrics](View-Metrics)
+2. [View Predictions](View-Predictions)
+
