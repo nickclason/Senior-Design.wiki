@@ -13,5 +13,14 @@
 * Q: How is Nancy Pelosi such a successful trader?
   * A: She's not, she just definitely does not communicate with her husband and he makes his own trades without any knowledge whatsoever obviously.
 
+* Q: Are you a financial advisor?
+  * A: No
+
+* Q: Is this financial advice?
+  * A: No
+
+* Q: Is this purely for entertainment purposes?
+  * A: Yes
+
 * Q: Stonks?
   * A: up
