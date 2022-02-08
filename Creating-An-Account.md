@@ -2,7 +2,7 @@ If you do not already have an account, you will need to create one before procee
 
 You should then be redirected to the registration page, where you can fill out the form to create an account. Once finished, click *Sign Up* to complete your account creation.
 
-<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/Register.png" width="150" height="280">
+<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/Register.png" width="500" height="500">
 
 #### First Name and Last Name Fields
 Here is where you enter your First and Last Name and is how you will be greeted around the website.
