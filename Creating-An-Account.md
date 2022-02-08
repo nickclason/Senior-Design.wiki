@@ -14,4 +14,4 @@ This must be a valid email address and is how you will login to your account aft
 Must be 8 characters minimum
 
 #### Sign up
-After you complete all of the fields above, click this button to complete account registration
+After you complete all of the fields above, click this button to complete account registration, and be directed to the [login](Login-To-Account) page.
