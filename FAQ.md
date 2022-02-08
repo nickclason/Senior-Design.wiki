@@ -12,3 +12,5 @@
 
 * Q: Can the information I find via this application suffice as my only source for all my investment-related decisions?
   * A: **No.** While helpful information can certainly be found throughout this application, it is all intended to serve as supplementary information only. Because this application is limited solely to financial data, it lacks all other important context such as earnings reports, product announcements, lawsuits, etc.
+
+***
