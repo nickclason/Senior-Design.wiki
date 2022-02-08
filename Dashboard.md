@@ -3,7 +3,7 @@ Once you have successfully [logged in](Login-To-Account) to your account, you wi
 There are several features of this page including:
 
 1. [Transactions](Create-Transaction)
-  ** The Transactions form allows you to add transactions to your account
+  * The Transactions form allows you to add transactions to your account
 
 2. Portfolio
   * The *Portfolio* widget displays all of your current holdings and values.
