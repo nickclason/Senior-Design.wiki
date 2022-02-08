@@ -5,7 +5,7 @@ There are several features of this page including:
 1. [Transactions](Create-Transaction)
   * The Transactions form allows you to add transactions to your account
 
-2. (Portfolio)[Portfolio]
+2. [Portfolio](Portfolio)
   * The *Portfolio* widget displays all of your current holdings and values.
 
 3. (Portfolio Chart)[Portfolio-Chart)
