@@ -2,8 +2,11 @@ Once you have successfully [logged in](Login-To-Account) to your account, you wi
 
 There are several features of this page including:
 
-1. Transactions
- * The Transactions form allows you to add transactions to your account, to increase/decrease your portfolio and track your holdings.
+1. [Transactions](Create-Transaction)
+  * The Transactions form allows you to add transactions to your account
 
 2. Portfolio
+  * The *Portfolio* widget displays all of your current holdings and values.
+
 3. Portfolio Chart 
+  * The *Portfolio Chart* widget displays your portfolios value over time to allow you to better see growth in your account.
