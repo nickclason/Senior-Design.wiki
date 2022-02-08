@@ -2,4 +2,4 @@
 
 Also on your [Dashboard](Dashboard) is your *Portfolio Chart*. This is where you can see how your [Portfolio](Portfolio) has performed over time. It tracks your portfolios value over time, as seen below:
 
-<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/chart.png" width="700" height="280">
+<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/chart.png" width="900" height="280">
