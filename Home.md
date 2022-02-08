@@ -19,8 +19,9 @@
 ### Getting Started
 1. [Creating an Account](Creating-An-Account)
 2. [Login to Account](Login-To-Account)
-3. [Add to Portfolio](Add-To-Portfolio)
-4. [Customize Dashboard](Customize-Dashboard)
+3. [Dashboard](Dashboard)
+4. [Add to Portfolio](Add-To-Portfolio)
+
 
 ### How to use analytics
 1. [View Metrics](View-Metrics)
