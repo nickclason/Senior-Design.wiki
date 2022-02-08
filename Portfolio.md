@@ -4,17 +4,17 @@ The portfolio area of your [Dashboard](Dashboard] contains information about all
 
 <img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/portfolio.png" width="375" height="280">
 
-# Logo
+#### Logo
 You can see the company logo for each of your holdings
 
-# Symbol
+#### Symbol
 In this column the stocks ticker symbol is displayed to you
 
-# Quantity
+#### Quantity
 This column displays how many shares you currently have in your portfolio
 
-# Current Value
+#### Current Value
 This column shows you the current value per share of the stock
 
-# Total Value
+#### Total Value
 This column displays the total value of your positions in a stock
