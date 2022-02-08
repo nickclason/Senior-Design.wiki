@@ -5,3 +5,13 @@ You should then be redirected to the registration page, where you can fill out t
 ![](image_url)
 
 #### First Name and Last Name Fields
+Here is where you enter your First and Last Name and is how you will be greeted around the website.
+
+#### Email Address
+This must be a valid email address and is how you will login to your account after creation
+
+#### Password
+Must be 8 characters minimum
+
+#### Sign up
+After you complete all of the fields above, click this button to complete account registration
