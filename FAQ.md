@@ -1,26 +1,14 @@
-* Q: Why are you doing this
-  * A: Great question
+* Q: What do I need to get started with using this application?
+  * A: Simply connect to the website and create an account; you will then have access to all of the application's features.
 
-* Q: Will we finish?
-  * A: No clue
+* Q: Do I have to pay to use this application or any additional features?
+  * A: No; Full and free access to all application features is available to all users.
 
-* Q: How does CSS work?
-  * A: No one knows
+* Q: Is there offline access to this application?
+  * A: Unfortunately no; since all of the features rely on access to up-to-date data, a consistent internet connection is required.
 
-* Q: How did Ben get an A on that test freshman year that he magically never got back?
-  * A: It was certainly lost
+* Q: Is this application available on mobile devices?
+  * A: The web application is available on mobile devices; however, we recommend access via PC for an optimized display experience.
 
-* Q: How is Nancy Pelosi such a successful trader?
-  * A: She's not, she just definitely does not communicate with her husband and he makes his own trades without any knowledge whatsoever obviously.
-
-* Q: Are you a financial advisor?
-  * A: No
-
-* Q: Is this financial advice?
-  * A: No
-
-* Q: Is this purely for entertainment purposes?
-  * A: Yes
-
-* Q: Stonks?
-  * A: up
+* Q: Can the information I find via this application suffice as my only source for all my investment-related decisions?
+  * A: **No.** While helpful information can certainly be found throughout this application, it is all intended to serve as supplementary information only. Because this application is limited solely to financial data, it lacks all other important context such as earnings reports, product announcements, lawsuits, etc.
