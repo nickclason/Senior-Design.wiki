@@ -7,6 +7,9 @@
 * Q: Is there offline access to this application?
   * A: Unfortunately no; since all of the features rely on access to up-to-date data, a consistent internet connection is required.
 
+* Q: Can I buy/sell actual stocks through this application
+  * A: No; this application allows you to track investments made elsewhere. It is not an exchange/trading platform.
+
 * Q: Is this application available on mobile devices?
   * A: The web application is available on mobile devices; however, we recommend access via PC for an optimized display experience.
 
