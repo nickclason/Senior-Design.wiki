@@ -14,6 +14,9 @@
 7. [Budget](Budget)
 8. [Appendix](Appendix)
 9. [Code Repository](https://github.com/nickclason/Senior-Design)
+---
+Spring 2022
+[Poster](https://docs.google.com/presentation/d/1wBaIZcZUBT2ij0BBxDG0qsL689zQzl2uXs02Sip6dDU/edit?usp=sharing)
 
 ## User Guide
 ### Getting Started
