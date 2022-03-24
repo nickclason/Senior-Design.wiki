@@ -1,8 +1,10 @@
 Once you have created an account, you must login before being able to access the rest of the website. Navigate to the *Login* page by selecting the *Login* button from the Navigation Bar on any page.
 
+<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/HomeLogin.png" width="700" height="350">
+
 If you do not already have an account you will need to create one [here](Creating-An-Account) before proceeding further.
 
-<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/Login.png" width="400" height="350">
+<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/Login.png" width="700" height="350">
 
 #### Email
 Enter the email you used to create your account
