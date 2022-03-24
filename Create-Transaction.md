@@ -2,7 +2,7 @@
 
 Transactions are how you add/remove holdings from your SCK account. In order to create a transaction you must complete the following form:
 
-<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/example_transaction.png" width="400" height="280">
+<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/AddTransaction.png" width="400" height="280">
 
 #### Symbol
 This is where you enter the stock ticker for the asset you wish to create a transaction for
