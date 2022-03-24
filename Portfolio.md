@@ -2,7 +2,7 @@
 
 The portfolio area of your [Dashboard](Dashboard] contains information about all of the stocks you currently own based on your transactions you have added to the website. Several pieces of information are displayed in your portfolio as seen in the image below:
 
-<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/portfolio.png" width="375" height="280">
+<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/PortfolioHoldings.png">
 
 #### Logo
 You can see the company logo for each of your holdings
