@@ -1,17 +1,17 @@
 # User Interface Specification
 
 * Pages
-    * Home
-        * Sidebar element (login, logout, register, dashboard, home, help)
+    * **Home**
+        * **Sidebar element** (login, logout, register, dashboard, home, help)
         * Header (Learn More, Introduction)
         * Daily Winners/Losers
         * Weekly Winners/Losers
-    * Dashboard
-        * Sidebar element (login, logout, register, dashboard, home, help)
+    * **Dashboard**
+        * **Sidebar element** (login, logout, register, dashboard, home, help)
         * Widget Area
             * Dynamically sized area to display resizable widgets.
             * Supports any number of rows/columns to accommodate any number/orientation of widgets.
-                * Widgets
+                * **Widgets**
                     * A widget is a resizable tile that can contain any content that we wish to display in it
                     * Allows for a reusable and robust way to display information on the dashboard
 
