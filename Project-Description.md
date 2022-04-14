@@ -1,7 +1,7 @@
 # Project Abstract
 SCK Finance is a financial investing web application designed for everyday investors. It provides analytics-driven insights using machine learning. It also provides users with a full financial-tracking experience, plus all the tools needed to properly research important investment decisions including market news, policy-maker investments, and more.
 
-
+----
 
 ### Goal
 ##### Create a web application that provides financial investment insight for its users
