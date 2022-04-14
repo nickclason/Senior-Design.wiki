@@ -9,15 +9,13 @@
     * [Slides](https://docs.google.com/presentation/d/1ifjhQgHcJ_oMO2ccbCRV8ky_JxGwqiBUsKVPv2_GSPA/edit?usp=sharing)
     * [Video Presentation](https://www.youtube.com/watch?v=kmq600GHvZI)
 
-5. [Self-Assessment Essays](Self-Assesment-Essays)
-6. [Professional Biographies](Professional-Biographies)
-7. [Budget](Budget)
-8. [Appendix](Appendix)
-9. [Code Repository](https://github.com/nickclason/Senior-Design)
----
-Spring 2022
-
-10. [Poster](https://docs.google.com/presentation/d/1wBaIZcZUBT2ij0BBxDG0qsL689zQzl2uXs02Sip6dDU/edit?usp=sharing)
+5. [Fall Self-Assessment Essays](Self-Assessment-Essays)
+6. [Spring Self-Assessment Essays](Self-Assessment-Essays-Spring)
+7. [Professional Biographies](Professional-Biographies)
+8. [Budget](Budget)
+9. [Appendix](Appendix)
+10. [Code Repository](https://github.com/nickclason/Senior-Design)
+11. [Poster](https://docs.google.com/presentation/d/1wBaIZcZUBT2ij0BBxDG0qsL689zQzl2uXs02Sip6dDU/edit?usp=sharing)
 
 ## User Guide
 ### Getting Started
