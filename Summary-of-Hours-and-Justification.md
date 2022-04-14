@@ -18,7 +18,6 @@ More detailed information can be found in our [meeting logs] (https://github.com
 
 
 # Overall Project 
-# Spring 2022
 | Member | Hours | Amount (%) |
 | --- | --- | --- |
 | Nick | 120 | 70% | 
