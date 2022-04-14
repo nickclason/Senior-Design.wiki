@@ -10,8 +10,8 @@
         * [Slides](https://docs.google.com/presentation/d/1ifjhQgHcJ_oMO2ccbCRV8ky_JxGwqiBUsKVPv2_GSPA/edit?usp=sharing)
         * [Video Presentation](https://www.youtube.com/watch?v=kmq600GHvZI)
     * Spring 2022
-        * [Slides]()
-        * [Video Presentation]()
+        * [Slides](https://docs.google.com/presentation/d/1usZVTlwXw-YR4ap8W-qqaUj6I-l4CYf14nAl5F9Df5Y/edit#slide=id.p)
+        * [Video Presentation](https://www.youtube.com/watch?v=L_m-w2CnWA8)
 5. Self Assessment Essays
     * [Fall](Self-Assessment-Essays)
     * [Spring](Self-Assessment-Essays-Spring)
