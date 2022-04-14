@@ -1,3 +1,19 @@
+# User Interface Specification
+
+* Pages
+    * Home
+        * Sidebar element (login, logout, register, dashboard, home, help)
+        * Header (Learn More, Introduction)
+        * Daily Winners/Losers
+        * Weekly Winners/Losers
+    * Dashboard
+        * Sidebar element (login, logout, register, dashboard, home, help)
+        * Widget Area
+            * Dynamically sized area to display resizable widgets.
+            * Supports any number of rows/columns to accommodate any number/orientation of widgets.
+
+
+
 # User Interface Design
 
 Below you will find the final version of our User Interface and an explanation for each element
