@@ -2,6 +2,24 @@
 
 ## Final Design Report
 
+1. [Project Description]()
+2. [User Interface Specification]()
+3. [Test Plan and Results]()
+4. [User Manual]
+5. [Spring Final Presentation]()
+    * [Slides]()
+    * [Video]()
+6. [Final Expo Poster]()
+7. Self Assessments
+    * [Fall]()
+    * [Spring]()
+8. Summary of Hours and Justification
+    * [Nick]()
+    * [Jack]()
+    * [Ben]()
+9.
+
+
 1. [Project Description](Project-Description)
 2. [User Stories and Design Diagrams](User-Stories-and-Design-Diagrams)
 3. [Project Tasks, Timeline, and Effort Matrix](Task-List,-Timeline,-and-Effort-Matrix)
