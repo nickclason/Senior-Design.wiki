@@ -17,6 +17,8 @@
     * [Nick]()
     * [Jack]()
     * [Ben]()
+9. [Weekly Status Updates](https://github.com/nickclason/Senior-Design/blob/main/Assignments/ProjectStatus.md)
+
 ----
 ## Fall 2021 Design Documents
 1. [Project Description](Project-Description)
