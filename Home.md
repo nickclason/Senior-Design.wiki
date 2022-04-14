@@ -17,8 +17,7 @@
     * [Nick]()
     * [Jack]()
     * [Ben]()
-9.
-
+----
 ## Fall 2021 Design Documents
 1. [Project Description](Project-Description)
 2. [User Stories and Design Diagrams](User-Stories-and-Design-Diagrams)
