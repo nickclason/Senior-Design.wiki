@@ -11,6 +11,10 @@
         * Widget Area
             * Dynamically sized area to display resizable widgets.
             * Supports any number of rows/columns to accommodate any number/orientation of widgets.
+                * Widgets
+                    * A widget is a resizable tile that can contain any content that we wish to display in it
+                    * Allows for a reusable and robust way to display information on the dashboard
+
 
 
 
