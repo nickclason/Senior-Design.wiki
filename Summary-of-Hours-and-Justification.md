@@ -20,9 +20,9 @@ More detailed information can be found in our [meeting logs] (https://github.com
 # Overall Project 
 | Member | Hours | Amount (%) |
 | --- | --- | --- |
-| Nick | 250 | 65% | 
+| Nick | 250 | 66% | 
 | Ben | 90 | 19% | 
-| Jack | 80 | 16% | 
+| Jack | 80 | 15% | 
 
 All in all, each member of the group gave satisfactory work towards the project. The end result of the project surpassed the initial plan we made in the fall semester. This was largely due to Nick going the extra mile to develop exceptional features in the application. The team was highly organized in the fall semester; organization fell apart a bit more in the spring semester. Each member of the group has learned ample information about the technologies we used in SCK Finance. All in all this project was very successful, we feel the result delivered on all of initial requirements.
 More detailed information can be found in our [meeting logs] (https://github.com/nickclason/Senior-Design/blob/main/Assignments/ProjectStatus.md). 
