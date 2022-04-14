@@ -11,6 +11,8 @@ This is how users create an account on our application. More details can be foun
 <img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/Register.png">
 
 ## Login
+Once a user has an account, they can log in using the login button on the sidebar. More details can be found [here](Login-To-Account)
+<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/Login.png">
 
 ## 
 
