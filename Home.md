@@ -5,7 +5,7 @@
 1. [Project Description]()
 2. [User Interface Specification]()
 3. [Test Plan and Results]()
-4. [User Manual](https://github.com/nickclason/Senior-Design/wiki#UserGuide)
+4. [User Manual](https://github.com/nickclason/Senior-Design/wiki#User-Guide)
 5. [Spring Final Presentation]()
     * [Slides]()
     * [Video]()
