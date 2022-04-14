@@ -13,10 +13,7 @@
 7. Self Assessments
     * [Fall](Self-Assesment-Essays)
     * [Spring](Self-Assessment-Essays-Spring)
-8. Summary of Hours and Justification
-    * [Nick]()
-    * [Jack]()
-    * [Ben]()
+8. [Summary of Hours and Justification](Summary-of-Hours-and-Justification)
 9. [Weekly Status Updates](https://github.com/nickclason/Senior-Design/blob/main/Assignments/ProjectStatus.md)
 
 ----
