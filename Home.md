@@ -4,7 +4,7 @@
 
 1. [Project Description](Project-Description)
 2. [User Interface Specification](UI-Spec)
-3. [Test Plan and Results](Test-Plan-Results)
+3. [Test Plan and Results](Test-Plan-and-Results)
 4. [User Manual](https://github.com/nickclason/Senior-Design/wiki#User-Guide)
 5. Spring Final Presentation
     * [Slides](https://docs.google.com/presentation/d/1usZVTlwXw-YR4ap8W-qqaUj6I-l4CYf14nAl5F9Df5Y/edit#slide=id.p)
