@@ -13,8 +13,8 @@ The testing that will be conducted for our web application will be split into fo
 | DR1 | This test will ensure that a user can select a financial entity and its corresponding price history and information is retrieved from the database and displayed to the user | Pass | - |
 | DR2 | This test will ensure that when a user navigates to their portfolio within the application, their assets’ corresponding data for prices and amounts display successfully | Pass | - |
 | DR3 | This test will ensure that a user can request the model’s price projection and a generated price outlook will be returned to the user | Pass | - |
-| DB1 | This test will ensure that the database query when logging in returns the correct response | Pass | - |
-| DB2 | This test will ensure that the database query for registering a user returns the correct response and commits the user to the database | res | - |
+| DB1 | This test will ensure that the database query when logging in returns the correct response | Pass | Tested by sending requests directly to backend without interfacing with frontend  |
+| DB2 | This test will ensure that the database query for registering a user returns the correct response and commits the user to the database | Pass | Tested by sending requests directly to backend without interfacing with frontend |
 | C1 | This test will ensure that a user can access the web application successfully across different browsers and platforms, such as Chrome and Firefox on PC, Mac, and Mobile | Pass/Fail | Functions properly on desktop browsers, mobile browsers need more work to function 100% correctly |
 
 
