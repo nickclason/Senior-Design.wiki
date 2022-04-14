@@ -3,7 +3,7 @@ SCK Finance is a financial investing web application designed for everyday inves
 
 
 
-### Goal: Create a web application that provides financial investment insight for its users
+# Goal: Create a web application that provides financial investment insight for its users
 **This application will**:
 * track existing financial data of historical stock/crypto prices.
 * track investments made by government officials, who often have insight on direction of market based on upcoming policy changes.
