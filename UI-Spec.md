@@ -14,5 +14,7 @@ This is how users create an account on our application. More details can be foun
 Once a user has an account, they can log in using the login button on the sidebar. More details can be found [here](Login-To-Account)
 <img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/Login.png">
 
-## 
+## Dashboard
+Once a user is logged in, they are taken to their Dashboard, which is the main focus of the application. More details can be found [here](Dashboard)
+<img src="https://github.com/nickclason/Senior-Design/blob/main/Assignments/UserGuide/Dashboard.png">
 
