@@ -11,7 +11,7 @@
     * [Video](https://www.youtube.com/watch?v=L_m-w2CnWA8)
 6. [Final Expo Poster](https://docs.google.com/presentation/d/1wBaIZcZUBT2ij0BBxDG0qsL689zQzl2uXs02Sip6dDU/edit#slide=id.p)
 7. Self Assessments
-    * [Fall](Self-Assessment-Essays)
+    * [Fall](Self-Assesment-Essays)
     * [Spring](Self-Assessment-Essays-Spring)
 8. Summary of Hours and Justification
     * [Nick]()
@@ -31,7 +31,7 @@
         * [Slides](https://docs.google.com/presentation/d/1usZVTlwXw-YR4ap8W-qqaUj6I-l4CYf14nAl5F9Df5Y/edit#slide=id.p)
         * [Video Presentation](https://www.youtube.com/watch?v=L_m-w2CnWA8)
 5. Self Assessment Essays
-    * [Fall](Self-Assessment-Essays)
+    * [Fall](Self-Assesment-Essays)
 6. [Professional Biographies](Professional-Biographies)
 7. [Budget](Budget)
 8. [Appendix](Appendix)
